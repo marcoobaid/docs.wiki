@@ -4,15 +4,15 @@
 1. **Convert QEMU image to raw image**
 
     Convert the QEMU image to a raw/dd image using the **qemu-img** utility.
+
     `emu-img convert  qemudisk.img -O raw  qemudisk.raw`
+
     <sup>_(Qemu disk maybe of q2cow extension)_</sup>
-<br>
 
 2. **Convert the RAW image into a VDI image** 
 
     `VBoxManage convertfromraw qemudisk.raw --format vdi  vbox.vdi
     `
-<br>
 
 3. **Compact the image**
 
@@ -25,7 +25,6 @@
     Throw away the intermediate raw image and backup the image we started with for <u>**_archive purposes!_**</u>
 
     `rm qemudisk.raw`
-<br>
 
 5. **Generate a new UUID for VDI disk**
 
