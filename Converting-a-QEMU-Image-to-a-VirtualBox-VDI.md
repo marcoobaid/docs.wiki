@@ -1,4 +1,4 @@
-###Converting a QEMU Image to a VirtualBox VDI
+### Converting a QEMU Image to a VirtualBox VDI
 <hr>
 
 1. **Convert QEMU image to raw image**
