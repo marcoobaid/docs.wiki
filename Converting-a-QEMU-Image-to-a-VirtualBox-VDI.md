@@ -18,7 +18,6 @@
 
     Smaller images are better! It is likely the image is already compact; however this also doubles as an integrity check.
     `VBoxManage modifyhd vbox.vdi --compact`
-<br>
 
 4. **Cleanup**
 
