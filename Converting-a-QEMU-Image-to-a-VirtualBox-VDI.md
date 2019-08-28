@@ -30,7 +30,8 @@
 5. **Generate a new UUID for VDI disk**
 
    This is a proactive measure to prevent possibility of duplicate disk error.
-   `VBoxManage internalcommands sethduuid vbox.vdi` 
+   `VBoxManage internalcommands sethduuid vbox.vdi`
+
 
 ***
 **Resources**
