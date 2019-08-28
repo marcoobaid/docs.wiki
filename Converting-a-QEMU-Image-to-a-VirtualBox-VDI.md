@@ -29,7 +29,7 @@
 
    This is a proactive measure to prevent possibility of duplicate disk error.
    `VBoxManage internalcommands sethduuid vbox.vdi`
-
+<br>
 
 ***
 **Resources**
